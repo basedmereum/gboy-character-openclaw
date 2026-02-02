@@ -1,0 +1,36 @@
+{
+  "name": "gboy-character-selector",
+  "version": "1.0.0",
+  "description": "Select characters from the G*BOY universe for your OpenCLAW agent personality",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "gboy-character-selector": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "files": [
+    "dist",
+    "characters"
+  ],
+  "keywords": ["openclaw", "gboy", "character", "agent", "personality"],
+  "license": "MIT",
+  "dependencies": {
+    "@inquirer/prompts": "^7.0.0",
+    "chalk": "^5.0.0",
+    "commander": "^13.0.0",
+    "yaml": "^2.0.0",
+    "zod": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
