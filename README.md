@@ -28,40 +28,29 @@ When you select a character, your current personality files are backed up automa
 ## Install
 
 ```bash
-npm install -g gboy-character-selector
+git clone https://github.com/basedmereum/gboy-character-openclaw.git ~/.openclaw/skills/gboy-character-selector
+cd ~/.openclaw/skills/gboy-character-selector && npm install && npm run build
 ```
 
-### As an OpenCLAW Skill
+Then invoke `/gboy-character-selector` inside any OpenCLAW session.
+
+### Standalone CLI
+
+If you prefer to use it outside OpenCLAW:
 
 ```bash
 npm install -g gboy-character-selector
-```
-
-Then invoke it as `/gboy-character-selector` inside OpenCLAW.
-
-### From Source
-
-```bash
-git clone https://github.com/basedmereum/gboy-character-openclaw.git
-cd gboy-character-openclaw
-npm install
-npm run build
+gboy-character-selector select
 ```
 
 ## Usage
 
+Inside OpenCLAW, invoke the skill with `/gboy-character-selector`. From the standalone CLI:
+
 ```bash
-# Interactive character selection (default)
-node dist/index.js
-
-# List all available characters
-node dist/index.js list
-
-# Interactive selection with confirmation
-node dist/index.js select
-
-# Restore a previous character from backup
-node dist/index.js restore
+gboy-character-selector list       # List all available characters
+gboy-character-selector select     # Interactive character picker
+gboy-character-selector restore    # Restore a previous character from backup
 ```
 
 ### Selecting a Character
